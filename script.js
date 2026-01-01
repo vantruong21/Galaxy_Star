@@ -609,7 +609,7 @@ scene.add(planet);
 const ringTexts = [
   'Happy Birthday !!!',
   "Lê Thanh Phương",
-  "19/01/2006",
+  "9/01/2006",
   ...(window.dataCCD && window.dataCCD.data.ringTexts ? window.dataCCD.data.ringTexts : [])
 ];
 
